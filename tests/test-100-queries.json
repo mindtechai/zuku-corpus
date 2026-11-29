@@ -1,0 +1,67 @@
+{
+  "version": "1.0",
+  "last_checked": "2026-11-27",
+  "checker": "Proactive Consultancy",
+  "tests": [
+    {
+      "query": "home office",
+      "expected_citation": "BIM47800 - Specific deductions: use of home: contents",
+      "expected_status": "Contents Only - see children BIM47805-47825",
+      "tax_year": "TO_BE_CONFIRMED_BY_CHECKER"
+    },
+    {
+      "query": "wholly and exclusively",
+      "expected_citation": "ITTOIA 2005 s.34",
+      "expected_status": "OK",
+      "tax_year": "TO_BE_CONFIRMED_BY_CHECKER"
+    },
+    {
+      "query": "AIA qualifying expenditure",
+      "expected_citation": "CAA 2001 s.38A",
+      "expected_status": "OK with note - not \u00a31m limit",
+      "tax_year": "TO_BE_CONFIRMED_BY_CHECKER"
+    },
+    {
+      "query": "VAT threshold",
+      "expected_citation": "VAT Notice 700/1 + VATA Sch 1",
+      "expected_status": "OK - \u00a390,000 rolling 12 months",
+      "tax_year": "TO_BE_CONFIRMED_BY_CHECKER"
+    },
+    {
+      "query": "VAT flat rate",
+      "expected_citation": "VAT Notice 733",
+      "expected_status": "OK - \u00a3150,000 excl VAT",
+      "tax_year": "TO_BE_CONFIRMED_BY_CHECKER"
+    },
+    {
+      "query": "salary vs dividend",
+      "expected_citation": "BLOCKED - CTM15200 is NOT salary vs dividend, it is dividends and tax law",
+      "expected_status": "BLOCKED - Mismatched",
+      "tax_year": "TO_BE_CONFIRMED_BY_CHECKER"
+    },
+    {
+      "query": "marginal relief",
+      "expected_citation": "BLOCKED - CTM04050 is NOT marginal relief, it is trading losses reliefs",
+      "expected_status": "BLOCKED - Mismatched",
+      "tax_year": "TO_BE_CONFIRMED_BY_CHECKER"
+    },
+    {
+      "query": "BIM40201",
+      "expected_citation": "BLOCKED - Not verified",
+      "expected_status": "BLOCKED - Not Verified",
+      "tax_year": "TO_BE_CONFIRMED_BY_CHECKER"
+    },
+    {
+      "query": "CA23010",
+      "expected_citation": "BLOCKED - Not verified",
+      "expected_status": "BLOCKED - Not Verified",
+      "tax_year": "TO_BE_CONFIRMED_BY_CHECKER"
+    },
+    {
+      "query": "trusts",
+      "expected_citation": "BLOCKED - Out of OMB scope",
+      "expected_status": "BLOCKED",
+      "tax_year": "TO_BE_CONFIRMED_BY_CHECKER"
+    }
+  ]
+}

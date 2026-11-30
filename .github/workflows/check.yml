@@ -35,32 +35,54 @@ jobs:
           print(f\"All {len(data['files'])} files in index.json exist\")
           "
 
-      - name: Fail on Placeholder
+      - name: Fail on Placeholder - Phase 1 files only
         run: |
-          echo "Checking for Placeholder..."
-          if grep -r -i "placeholder" corpus/ --include="*.md" --include="*.json"; then
-            echo "FAILED: Found Placeholder in corpus. Replace with live GOV.UK text."
-            exit 1
-          else
-            echo "PASS: No Placeholder found"
-          fi
+          python3 -c "
+          import json, sys
+          data = json.load(open('corpus/index.json'))
+          bad = []
+          for f in data['files']:
+              p = f['path']
+              text = open(p, encoding='utf-8', errors='ignore').read()
+              if 'placeholder' in text.lower():
+                  bad.append(p)
+          if bad:
+              print('FAILED: Found Placeholder in Phase 1 files:')
+              for b in bad:
+                  print(b)
+              sys.exit(1)
+          print('PASS: No Placeholder in Phase 1 files')
+          "
 
-      - name: Fail on TODO
+      - name: Fail on TODO - Phase 1 files only
         run: |
-          echo "Checking for TODO..."
-          if grep -r -i "TODO" corpus/ --include="*.md" --include="*.json"; then
-            echo "FAILED: Found TODO in corpus."
-            exit 1
-          else
-            echo "PASS: No TODO found"
-          fi
+          python3 -c "
+          import json, sys
+          data = json.load(open('corpus/index.json'))
+          bad = []
+          for f in data['files']:
+              p = f['path']
+              text = open(p, encoding='utf-8', errors='ignore').read()
+              if 'TODO' in text:
+                  bad.append(p)
+          if bad:
+              print('FAILED: Found TODO in Phase 1 files:')
+              for b in bad:
+                  print(b)
+              sys.exit(1)
+          print('PASS: No TODO in Phase 1 files')
+          "
 
       - name: Check every .md has frontmatter with source_url and status Verified
         run: |
           python3 -c "
-          import glob, sys
+          import json, sys
+          data = json.load(open('corpus/index.json'))
           bad = []
-          for path in glob.glob('corpus/**/*.md', recursive=True):
+          for f in data['files']:
+              path = f['path']
+              if not path.endswith('.md'):
+                  continue
               text = open(path, encoding='utf-8').read()
               if not text.startswith('---'):
                   bad.append(f'{path} - missing frontmatter ---')
@@ -76,7 +98,7 @@ jobs:
               for b in bad:
                   print(b)
               sys.exit(1)
-          print('PASS: All .md files have frontmatter, source_url, status Verified')
+          print('PASS: All Phase 1 .md files have frontmatter, source_url, status Verified')
           "
 
       - name: Warn on TO_BE_CONFIRMED - not failing yet

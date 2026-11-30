@@ -1,4 +1,4 @@
-name: Zuku Corpus Check - Phase 1 Tightened Stage 1
+name: Zuku Corpus Check - Phase 1 Tightened Stage 2
 
 on:
   push:
@@ -73,6 +73,25 @@ jobs:
           print('PASS: No TODO in Phase 1 files')
           "
 
+      - name: Fail on TO_BE_CONFIRMED - Phase 1 files only - STAGE 2 LOCK
+        run: |
+          python3 -c "
+          import json, sys
+          data = json.load(open('corpus/index.json'))
+          bad = []
+          for f in data['files']:
+              p = f['path']
+              text = open(p, encoding='utf-8', errors='ignore').read()
+              if 'TO_BE_CONFIRMED' in text:
+                  bad.append(p)
+          if bad:
+              print('FAILED: Found TO_BE_CONFIRMED in Phase 1 files:')
+              for b in bad:
+                  print(b)
+              sys.exit(1)
+          print('PASS: No TO_BE_CONFIRMED in Phase 1 files - Stage 2 locked')
+          "
+
       - name: Check every .md has frontmatter with source_url and status Verified
         run: |
           python3 -c "
@@ -100,9 +119,3 @@ jobs:
               sys.exit(1)
           print('PASS: All Phase 1 .md files have frontmatter, source_url, status Verified')
           "
-
-      - name: Warn on TO_BE_CONFIRMED - not failing yet
-        run: |
-          echo "WARNING CHECK - TO_BE_CONFIRMED still allowed in Stage 1 for version dates only"
-          grep -r "TO_BE_CONFIRMED" corpus/ --include="*.md" || echo "No TO_BE_CONFIRMED found - ready for Stage 2"
-          echo "Stage 1 PASS - Stage 2 will fail on TO_BE_CONFIRMED once version dates are fixed"

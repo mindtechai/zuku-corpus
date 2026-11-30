@@ -6,18 +6,6 @@
   "rule": "Corpus-first, never invent citation, BIM number, rate, date, or version. If nothing retrieved, show BLOCKED - Not in Corpus - Needs Human Check.",
   "files": [
     {
-      "path": "corpus/hmrc-manuals/bim/bim40201-wholly-exclusively.md",
-      "title": "BIM40201 - Wholly and exclusively",
-      "source_type": "HMRC Manual",
-      "status": "Verified"
-    },
-    {
-      "path": "corpus/hmrc-manuals/bim/bim47800-use-of-home-contents.md",
-      "title": "BIM47800 - Use of home - Contents",
-      "source_type": "HMRC Manual",
-      "status": "Verified"
-    },
-    {
       "path": "corpus/hmrc-manuals/bim/bim47805.md",
       "title": "BIM47805 - Use of home - Introduction",
       "source_type": "HMRC Manual",
@@ -98,19 +86,19 @@
     {
       "path": "corpus/hmrc-manuals/income-tax-rates-personal-allowance.md",
       "title": "Income Tax Rates and Personal Allowance",
-      "source_type": "GOV.UK Guidance",
+      "source_type": "【entity-GOV.UK¦canonical_name=GOV.UK】 Guidance",
       "status": "Verified"
     },
     {
       "path": "corpus/hmrc-manuals/personal-savings-allowance.md",
       "title": "Personal Savings Allowance",
-      "source_type": "GOV.UK Guidance",
+      "source_type": "【entity-GOV.UK¦canonical_name=GOV.UK】 Guidance",
       "status": "Verified"
     },
     {
       "path": "corpus/hmrc-manuals/dividend-allowance.md",
       "title": "Dividend Allowance",
-      "source_type": "GOV.UK Guidance",
+      "source_type": "【entity-GOV.UK¦canonical_name=GOV.UK】 Guidance",
       "status": "Verified"
     },
     {
@@ -122,13 +110,13 @@
     {
       "path": "corpus/hmrc-manuals/corporation-tax-rates.md",
       "title": "Corporation Tax rates, expenses and reliefs - Rates",
-      "source_type": "GOV.UK Guidance",
+      "source_type": "【entity-GOV.UK¦canonical_name=GOV.UK】 Guidance",
       "status": "Verified"
     },
     {
       "path": "corpus/hmrc-manuals/trading-allowance.md",
       "title": "Tax-free allowances on property and trading income - Trading Allowance",
-      "source_type": "GOV.UK Guidance",
+      "source_type": "【entity-GOV.UK¦canonical_name=GOV.UK】 Guidance",
       "status": "Verified"
     },
     {

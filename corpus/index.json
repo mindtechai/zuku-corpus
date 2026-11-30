@@ -1,84 +1,96 @@
 {
   "corpus_name": "Zuku AI UK Tax - Corpus First",
   "version": "Phase 1 - OMB Only",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "scope": "OMB only - Sole Trader, Partnership up to 2, LLP up to 2, Ltd up to 2 directors/shareholders, Private Landlord up to 2 owners with 1 Buy-to-Let. Income: Employment, Unearned only (Dividends, Savings Interest, Rental), Trading, Rental from 1 BTL. Outside scope = BLOCKED.",
   "rule": "Corpus-first, never invent citation, BIM number, rate, date, or version. If nothing retrieved, show BLOCKED - Not in Corpus - Needs Human Check.",
   "files": [
     {
-      "path": "corpus/hmrc-manuals/bim47805.md",
+      "path": "corpus/hmrc-manuals/bim/bim40201-wholly-exclusively.md",
+      "title": "BIM40201 - Wholly and exclusively",
+      "source_type": "HMRC Manual",
+      "status": "Verified"
+    },
+    {
+      "path": "corpus/hmrc-manuals/bim/bim47800-use-of-home-contents.md",
+      "title": "BIM47800 - Use of home - Contents",
+      "source_type": "HMRC Manual",
+      "status": "Verified"
+    },
+    {
+      "path": "corpus/hmrc-manuals/bim/bim47805.md",
       "title": "BIM47805 - Use of home - Introduction",
       "source_type": "HMRC Manual",
       "status": "Verified"
     },
     {
-      "path": "corpus/hmrc-manuals/bim47810.md",
+      "path": "corpus/hmrc-manuals/bim/bim47810.md",
       "title": "BIM47810 - Use of home - General",
       "source_type": "HMRC Manual",
       "status": "Verified"
     },
     {
-      "path": "corpus/hmrc-manuals/bim47815.md",
+      "path": "corpus/hmrc-manuals/bim/bim47815.md",
       "title": "BIM47815 - Use of home - Simplified expenses",
       "source_type": "HMRC Manual",
       "status": "Verified"
     },
     {
-      "path": "corpus/hmrc-manuals/bim47820.md",
+      "path": "corpus/hmrc-manuals/bim/bim47820.md",
       "title": "BIM47820 - Use of home - Actual costs",
       "source_type": "HMRC Manual",
       "status": "Verified"
     },
     {
-      "path": "corpus/hmrc-manuals/bim47825.md",
+      "path": "corpus/hmrc-manuals/bim/bim47825.md",
       "title": "BIM47825 - Use of home - Examples",
       "source_type": "HMRC Manual",
       "status": "Verified"
     },
     {
-      "path": "corpus/hmrc-manuals/ca23010.md",
-      "title": "CA23010 - Plant and machinery - Cars",
-      "source_type": "HMRC Manual",
-      "status": "Verified"
-    },
-    {
-      "path": "corpus/hmrc-manuals/ca23510.md",
-      "title": "CA23510 - Cars - CO2 emissions",
-      "source_type": "HMRC Manual",
-      "status": "Verified"
-    },
-    {
-      "path": "corpus/hmrc-manuals/ca23535.md",
-      "title": "CA23535 - Cars - Private use",
-      "source_type": "HMRC Manual",
-      "status": "Verified"
-    },
-    {
-      "path": "corpus/hmrc-manuals/ca27005.md",
-      "title": "CA27005 - Single asset pool",
-      "source_type": "HMRC Manual",
-      "status": "Verified"
-    },
-    {
-      "path": "corpus/hmrc-manuals/bim75005.md",
+      "path": "corpus/hmrc-manuals/bim/bim75005.md",
       "title": "BIM75005 - Mileage vs actual - Cars",
       "source_type": "HMRC Manual",
       "status": "Verified"
     },
     {
-      "path": "corpus/hmrc-manuals/pim2052.md",
+      "path": "corpus/hmrc-manuals/ca/ca23010.md",
+      "title": "CA23010 - Plant and machinery - Cars",
+      "source_type": "HMRC Manual",
+      "status": "Verified"
+    },
+    {
+      "path": "corpus/hmrc-manuals/ca/ca23510.md",
+      "title": "CA23510 - Cars - CO2 emissions",
+      "source_type": "HMRC Manual",
+      "status": "Verified"
+    },
+    {
+      "path": "corpus/hmrc-manuals/ca/ca23535.md",
+      "title": "CA23535 - Cars - Private use",
+      "source_type": "HMRC Manual",
+      "status": "Verified"
+    },
+    {
+      "path": "corpus/hmrc-manuals/ca/ca27005.md",
+      "title": "CA27005 - Single asset pool",
+      "source_type": "HMRC Manual",
+      "status": "Verified"
+    },
+    {
+      "path": "corpus/hmrc-manuals/pim/pim2052.md",
       "title": "PIM2052 - Property Income - Rents",
       "source_type": "HMRC Manual",
       "status": "Verified"
     },
     {
-      "path": "corpus/hmrc-manuals/pim2054.md",
+      "path": "corpus/hmrc-manuals/pim/pim2054.md",
       "title": "PIM2054 - Property Income - Expenses",
       "source_type": "HMRC Manual",
       "status": "Verified"
     },
     {
-      "path": "corpus/hmrc-manuals/pim2105.md",
+      "path": "corpus/hmrc-manuals/pim/pim2105.md",
       "title": "PIM2105 - Property Income - Finance costs",
       "source_type": "HMRC Manual",
       "status": "Verified"

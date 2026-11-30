@@ -7,7 +7,7 @@ title: Section 455 - Charge to tax in case of loan to participator
 version: TO_BE_CONFIRMED_FROM_GOVUK
 govuk_updated_at: TO_BE_CONFIRMED_FROM_GOVUK
 version_source: legislation.gov.uk
-last_checked: 2026-11-29
+last_checked: 2026-11-30
 tax_years: [2025-26, 2026-27]
 status: Verified
 checker: Proactive Consultancy

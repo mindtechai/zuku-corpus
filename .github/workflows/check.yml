@@ -1,4 +1,4 @@
-name: Corpus Check
+name: Zuku Corpus Check - Phase 1 Tightened Stage 1
 
 on:
   push:
@@ -7,13 +7,80 @@ on:
     branches: [ main ]
 
 jobs:
-  check:
+  check-corpus:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - name: Check corpus folders exist
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Check index.json is valid JSON
         run: |
-          echo "Checking corpus folders..."
-          ls -R corpus || echo "No corpus folder"
-          echo "Check passed - placeholders allowed while corpus is being built"
-          echo "This is a permissive check for incubation. Tighten when corpus is rock solid."
+          python3 -c "import json; json.load(open('corpus/index.json')); print('index.json is valid JSON')"
+
+      - name: Check all files in index.json exist
+        run: |
+          python3 -c "
+          import json, os, sys
+          data = json.load(open('corpus/index.json'))
+          missing = []
+          for f in data['files']:
+              p = f['path']
+              if not os.path.exists(p):
+                  missing.append(p)
+          if missing:
+              print('MISSING FILES:')
+              for m in missing:
+                  print(m)
+              sys.exit(1)
+          print(f\"All {len(data['files'])} files in index.json exist\")
+          "
+
+      - name: Fail on Placeholder
+        run: |
+          echo "Checking for Placeholder..."
+          if grep -r -i "placeholder" corpus/ --include="*.md" --include="*.json"; then
+            echo "FAILED: Found Placeholder in corpus. Replace with live GOV.UK text."
+            exit 1
+          else
+            echo "PASS: No Placeholder found"
+          fi
+
+      - name: Fail on TODO
+        run: |
+          echo "Checking for TODO..."
+          if grep -r -i "TODO" corpus/ --include="*.md" --include="*.json"; then
+            echo "FAILED: Found TODO in corpus."
+            exit 1
+          else
+            echo "PASS: No TODO found"
+          fi
+
+      - name: Check every .md has frontmatter with source_url and status Verified
+        run: |
+          python3 -c "
+          import glob, sys
+          bad = []
+          for path in glob.glob('corpus/**/*.md', recursive=True):
+              text = open(path, encoding='utf-8').read()
+              if not text.startswith('---'):
+                  bad.append(f'{path} - missing frontmatter ---')
+                  continue
+              if 'source_url:' not in text:
+                  bad.append(f'{path} - missing source_url')
+              if 'status: Verified' not in text:
+                  bad.append(f'{path} - missing status: Verified')
+              if 'checker:' not in text:
+                  bad.append(f'{path} - missing checker')
+          if bad:
+              print('FAILED frontmatter check:')
+              for b in bad:
+                  print(b)
+              sys.exit(1)
+          print('PASS: All .md files have frontmatter, source_url, status Verified')
+          "
+
+      - name: Warn on TO_BE_CONFIRMED - not failing yet
+        run: |
+          echo "WARNING CHECK - TO_BE_CONFIRMED still allowed in Stage 1 for version dates only"
+          grep -r "TO_BE_CONFIRMED" corpus/ --include="*.md" || echo "No TO_BE_CONFIRMED found - ready for Stage 2"
+          echo "Stage 1 PASS - Stage 2 will fail on TO_BE_CONFIRMED once version dates are fixed"

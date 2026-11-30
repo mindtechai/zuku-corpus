@@ -54,8 +54,8 @@
       "status": "Verified"
     },
     {
-      "path": "corpus/hmrc-manuals/ca/ca23010.md",
-      "title": "CA23010 - Plant and machinery - Cars",
+      "path": "corpus/hmrc-manuals/ca/ca23010-aia.md",
+      "title": "CA23010 - Plant and machinery - Cars - AIA",
       "source_type": "HMRC Manual",
       "status": "Verified"
     },
@@ -96,7 +96,7 @@
       "status": "Verified"
     },
     {
-      "path": "corpus/hmrc-manuals/income-tax-rates.md",
+      "path": "corpus/hmrc-manuals/income-tax-rates-personal-allowance.md",
       "title": "Income Tax Rates and Personal Allowance",
       "source_type": "GOV.UK Guidance",
       "status": "Verified"

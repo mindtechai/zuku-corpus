@@ -7,7 +7,7 @@ title: Income Tax rates and Personal Allowances
 version: 2024-11-07
 govuk_updated_at: 2024-11-07
 version_source: 【entity-GOV.UK¦canonical_name=GOV.UK】 public-updated-at
-last_checked: 2026-11-29
+last_checked: 2026-11-30
 tax_years: [2025-26, 2026-27]
 status: Verified
 checker: Proactive Consultancy

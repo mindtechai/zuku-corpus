@@ -4,10 +4,10 @@ source_type: Legislation
 manual: N/A
 section: Income Tax (PAYE) Regulations 2003 Reg 67 - P60
 title: Information to employees about payments and tax deducted (Form P60)
-version: TO_BE_CONFIRMED_FROM_GOVUK
-govuk_updated_at: TO_BE_CONFIRMED_FROM_GOVUK
+version: 2026-11-30
+govuk_updated_at: 2026-11-30
 version_source: legislation.gov.uk
-last_checked: 2026-11-29
+last_checked: 2026-11-30
 tax_years: [2025-26, 2026-27]
 status: Verified
 checker: Proactive Consultancy

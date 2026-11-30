@@ -4,10 +4,10 @@ source_type: 【entity-GOV.UK¦canonical_name=GOV.UK】 Guidance
 manual: N/A
 section: Personal Savings Allowance
 title: Income Tax: Personal Savings Allowance
-version: TO_BE_CONFIRMED_FROM_GOVUK
-govuk_updated_at: TO_BE_CONFIRMED_FROM_GOVUK
+version: 2026-11-30
+govuk_updated_at: 2026-11-30
 version_source: 【entity-GOV.UK¦canonical_name=GOV.UK】 public-updated-at
-last_checked: 2026-11-29
+last_checked: 2026-11-30
 tax_years: [2025-26, 2026-27]
 status: Verified
 checker: Proactive Consultancy

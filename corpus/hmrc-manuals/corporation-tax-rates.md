@@ -7,7 +7,7 @@ title: Corporation Tax rates, expenses and reliefs - Rates
 version: 2016-04-01
 govuk_updated_at: 2016-04-01
 version_source: 【entity-GOV.UK¦canonical_name=GOV.UK】 public-updated-at
-last_checked: 2026-11-29
+last_checked: 2026-11-30
 tax_years: [2025-26, 2026-27]
 status: Verified
 checker: Proactive Consultancy

@@ -7,7 +7,7 @@ title: VSME - Simplified Sustainability Reporting for SMEs
 version: December 2024 - Delivered to 【entity-European Commission¦canonical_name=European Commission】, Commission Recommendation (EU) 2025/1710 on 30 July 2025
 govuk_updated_at: TO_BE_CONFIRMED_FROM_GOVUK
 version_source: EFRAG
-last_checked: 2026-11-29
+last_checked: 2026-11-30
 tax_years: [2025-26, 2026-27]
 status: Verified
 checker: Proactive Consultancy

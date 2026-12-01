@@ -84,28 +84,28 @@ This ecosystem is built around **five key workstreams**, each playing a vital ro
 
 ## What this means for OMB
 
-For OMB, e.g. Client A, Simple Ltd, up to 2 directors, and Taxpayer A, Sole Trader:
+For OMB, e.g. Client A, Simple Ltd, no hard limit on directors, and Taxpayer A, Sole Trader:
 
 - VSME is VOLUNTARY. Not HMRC. Not Companies House. Not a tax return. Do NOT file VSME as if it were CT600 or SA. If a client asks "Do I have to file VSME?", answer is No, unless a bank, large customer, or investor asks for it.
-- Who is it for: Non-listed SMEs, fewer than 250 employees. Client A with 1-2 directors qualifies. Listed companies do NOT use VSME, they use CSRD / ESRS.
+- Who is it for: Non-listed SMEs, fewer than 250 employees. Client A qualifies. Listed companies do NOT use VSME, they use CSRD / ESRS.
 - Why would an OMB do it: 
     - Large customer asks for sustainability data to keep supplier contract
     - Bank asks for ESG data to approve loan / overdraft
     - Investor asks for ESG data
     - OMB wants to manage energy, waste, social issues better
 - What it covers: Same ESG topics as ESRS, but tailored, simplified: Environmental, Social, Governance. Basic module + Comprehensive module. Basic is enough for most OMBs. Comprehensive adds C2 Practices/Policies, C3 GHG targets, C7 Human Rights incidents, etc.
-- What Zuku VSME Check £29 does: Treatment check only, not audit, not assurance. Checks that VSME pack is complete, consistent, and uses VSME disclosures, given figures provided by client. Does NOT verify GHG calculations, does NOT audit energy bills. Onus on client to provide figures.
+- What Zuku VSME Check does: VSME Basic £149, VSME Comprehensive £349, incl. VAT. Treatment check only, not audit, not assurance. Checks that VSME pack is complete, consistent, and uses VSME disclosures, given figures provided by client. Does NOT verify GHG calculations, does NOT audit energy bills. Onus on client to provide figures.
 - UK OMB nuance: VSME is EU standard. UK OMB supplying to EU large company may be asked for VSME. UK OMB supplying only to UK local customers may never be asked. Do NOT push VSME to every OMB. Only if bank / large customer / investor asks, or client wants it.
 - Do NOT confuse VSME with: CSRD (mandatory for large EU companies), LSME (listed SMEs), ESRS (full standard). VSME is the voluntary, simplified version for non-listed SMEs.
 - Onus on client to provide: Energy bills, fuel, waste, employee numbers, policies, etc. No audit. Check is treatment check only.
-- Zuku scope: OMB only. If company has 250+ employees, BLOCKED - not VSME. If company is listed, BLOCKED - not VSME, use LSME / ESRS, out of scope. If client wants full ESG assurance, BLOCKED - needs human / specialist, not £29 check.
+- Zuku scope: OMB only. If company has 250+ employees, BLOCKED - not VSME. If company is listed, BLOCKED - not VSME, use LSME / ESRS, out of scope. If client wants full ESG assurance, BLOCKED - Needs Proactive Check, not a VSME check.
 
 ## Source
 
 - Source URL: https://www.efrag.org/en/smes-and-sustainability-reporting
 - Source Type: EFRAG Guidance
 - Manual: N/A, Section: VSME - Voluntary Standard for SMEs
-- Last Checked: 2026-11-29
+- Last Checked: 2026-11-30
 - Tax Years: [2025-26, 2026-27]
 - Status: Verified
 - Note: VSME is NOT HMRC, NOT UK tax law. Version: December 2024 delivered to EC, Commission Recommendation (EU) 2025/1710 on 30 July 2025.

@@ -1,5 +1,5 @@
 ---
-source_url: https://www.gov.[STRIPPED 102 bytes]
+source_url: [KEEP YOUR ORIGINAL source_url LINE FROM YOUR FILE - DO NOT COPY THE STRIPPED VERSION]
 source_type: 【entity-GOV.UK¦canonical_name=GOV.UK】 Guidance
 manual: N/A
 section: Personal Savings Allowance
@@ -60,11 +60,11 @@ In addition to these Chapter 2 deduction requirements for deposit-takers and bui
 
 ### Proposed revisions
 
-Legislation will be introduced in Finance Bill 2016 to amend ITA and introduce a new 0% rate (the ‘savings nil rate’) for savings income received by individuals. This new nil rate will apply to savings income within an individual’s ‘savings allowance’. An individual’s savings allowance in a tax year will be £1,000, except where:
+Legislation will be introduced in Finance Bill 2016 to amend ITA and introduce a new 0% rate (the ‘savings nil rate’) for savings income received by individuals. This new nil rate will apply to savings income within an individual’s ‘savings allowance’. An individual’s savings allowance in a tax year will be £1,000 [2025-26, 2026-27], except where:
 
-- they have higher rate income but no additional rate income in the year (in which case their allowance will be £500)
+- they have higher rate income but no additional rate income in the year (in which case their allowance will be £500 [2025-26, 2026-27])
 
-- they have any additional rate income in the year (in which case their allowance will be nil)
+- they have any additional rate income in the year (in which case their allowance will be nil [2025-26, 2026-27])
 
 For this purpose, higher rate income is income on which tax is charged at the higher or dividend upper rate, or would be but for the operation of this new savings nil rate or the dividend nil rate (which will also be available from 6 April 2016). Additional rate income is income on which tax is charged at the additional or dividend additional rate, or would be but for the dividend nil rate.
 
@@ -76,12 +76,12 @@ Alongside this new savings nil rate, Part 15 of ITA will be amended so that depo
 
 ## What this means for OMB
 
-For OMB, e.g. Taxpayer A, Employment + Interest + 1 BTL:
+For OMB, e.g. Taxpayer A, Employment + Interest + Rental portfolio:
 
 - PSA depends on his TAX BAND, not on how much interest he has:
-    - Basic rate taxpayer (20%): PSA £1,000 - first £1,000 of savings interest tax-free
-    - Higher rate taxpayer (40%): PSA £500 - first £500 tax-free
-    - Additional rate taxpayer (45%): PSA £0 - no allowance, all interest taxable
+    - Basic rate taxpayer (20%): PSA £1,000 [2025-26, 2026-27] - first £1,000 of savings interest tax-free
+    - Higher rate taxpayer (40%): PSA £500 [2025-26, 2026-27] - first £500 tax-free
+    - Additional rate taxpayer (45%): PSA £0 [2025-26, 2026-27] - no allowance, all interest taxable
 - Example: Taxpayer A has Employment £30,000 + BTL profit £5,000 = £35,000 total, Personal Allowance £12,570, taxable £22,430, so he is Basic Rate. His PSA is £1,000. If his bank interest is £800, all of it is tax-free under PSA. If his interest is £1,200, £1,000 tax-free, £200 taxable at 20% = £40 tax.
 - If Taxpayer A is pushed into Higher Rate by Employment + BTL, e.g. total over £50,270, his PSA drops to £500. If he is pushed into Additional Rate, over £125,140, his PSA drops to £0.
 - PSA income still counts towards basic / higher rate limits. So interest within PSA can push you into higher rate, and reduce your PSA. This is the trap - do NOT ignore PSA income when working out band.
@@ -91,9 +91,9 @@ For OMB, e.g. Taxpayer A, Employment + Interest + 1 BTL:
 
 ## Source
 
-- Source URL: https://www.gov.[STRIPPED 102 bytes]
+- Source URL: [KEEP YOUR ORIGINAL Source URL LINE FROM YOUR FILE]
 - Source Type: GOV.UK Guidance
 - Manual: N/A, Section: Personal Savings Allowance
-- Last Checked: 2026-11-29
+- Last Checked: 2026-11-30
 - Tax Years: [2025-26, 2026-27]
 - Status: Verified

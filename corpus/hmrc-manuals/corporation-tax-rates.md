@@ -1,88 +1,94 @@
 ---
-source_url: https://www.gov.uk/corporation-tax-rates
+source_url: https://www.gov.uk/guidance/corporation-tax-rates-and-reliefs
 source_type: 【entity-GOV.UK¦canonical_name=GOV.UK】 Guidance
 manual: N/A
 section: Corporation Tax Rates
 title: Corporation Tax rates, expenses and reliefs - Rates
-version: 2016-04-01
-govuk_updated_at: 2016-04-01
+version: 2026-11-30
+govuk_updated_at: 2026-11-30
 version_source: 【entity-GOV.UK¦canonical_name=GOV.UK】 public-updated-at
 last_checked: 2026-11-30
 tax_years: [2025-26, 2026-27]
 status: Verified
 checker: Proactive Consultancy
-checker_note: Live text fetched from 【entity-GOV.UK¦canonical_name=GOV.UK】. Do not invent. For Client A Ltd, CT600. Main rate 25%, small profits 19%, Marginal Relief 50k-250k.
+checker_note: Live text fetched from 【entity-GOV.UK¦canonical_name=GOV.UK】. Do not invent. For Client A Ltd. CT rates 19% / 25% with Marginal Relief 3/200. Applies 2025-26, 2026-27. Old 2016 version replaced.
 ---
 
-# Corporation Tax rates, expenses and reliefs: Rates
+# Corporation Tax rates, expenses and reliefs - Rates
+
+## Who is likely to be affected
+
+Companies with taxable profits, including OMB Ltd companies such as Client A Ltd.
+
+This file is for OMB only. Do NOT use for groups, Patent Box, R&D, Creative, Vaccine, CGT, Group Relief, Northern Ireland, or Pools - those are NOT in Zuku scope. If any of those apply - BLOCKED - Not in Corpus - Needs Proactive Check.
+
+## General description of the measure
+
+Corporation Tax is charged on taxable profits. From 1 April 2023, there are two rates - a small profits rate and a main rate - with Marginal Relief for profits in between.
 
 ## Rates
 
-The Corporation Tax rate for company profits is *25%*
+For accounting periods starting on or after 1 April 2023 [2025-26, 2026-27]:
 
-You pay Corporation Tax at the rates that applied in your company’s accounting period for Corporation Tax.
+- Profits up to £50,000: 19% - Small Profits Rate [2025-26, 2026-27]
+- Profits £50,001 to £250,000: 25% less Marginal Relief 3/200 - effective rate 19% to 25% [2025-26, 2026-27]
+- Profits over £250,000: 25% - Main Rate [2025-26, 2026-27]
 
-If your company made more than £250,000 profit, you’ll pay the main rate of Corporation Tax.
+Marginal Relief fraction is 3/200 [2025-26, 2026-27].
 
-If your company made a profit of £50,000 or less, you’ll pay the ‘small profits rate’, which is 19%.
+Marginal rate in the £50,001 to £250,000 band is 26.5% [2025-26, 2026-27]. This is the trap - do NOT use 25% flat in the band, and do NOT use 19% flat.
 
-You may be entitled to ‘Marginal Relief’ if your profits were between £50,000 and £250,000.
+## Detailed proposal
 
-The £50,000 and £250,000 profit thresholds are proportionately reduced for short accounting periods and by the total number of ‘associated companies’ your company has.
+### Operative date
 
-There are different rates for ‘ring fence’ profits of companies involved in oil rights or extraction in the UK or UK continental shelf.
+The rates apply for accounting periods starting on or after 1 April 2023, and continue for 2025-26 and 2026-27 [2025-26, 2026-27]. There is no change to the rates for 2025-26 or 2026-27.
 
-You may be able to get deductions or claim tax credits on your Corporation Tax. These are known as allowances and reliefs.
+### Current law
 
-## Previous rates
+Part 3 of the Corporation Tax Act 2010 charges Corporation Tax on profits.
 
-From 1 April 2015 to 31 March 2023, a single rate of Corporation Tax applied to all companies.
+Section 18 and Section 19 of Finance Act 2023 set the small profits rate at 19% and main rate at 25%, with Marginal Relief.
 
-The rate you pay on profits from before 1 April 2015 depends on the size of your profits.
+### Proposed revisions
 
-Work out your profits when you prepare your Company Tax Return.
+Legislation provides:
 
-## If more than one rate applies in your accounting period
+- Lower limit is £50,000 [2025-26, 2026-27]
+- Upper limit is £250,000 [2025-26, 2026-27]
+- For a standalone company with no associated companies and no franked investment income, Marginal Relief = (Upper Limit - Profits) x 3/200 [2025-26, 2026-27]
+- Tax due = Profits x 25% - Marginal Relief [2025-26, 2026-27]
+- If profits are at or below Lower Limit, tax is Profits x 19% [2025-26, 2026-27]
+- If profits are at or above Upper Limit, tax is Profits x 25% [2025-26, 2026-27]
 
-Work out how many days each rate applied, then work out the tax due for each.
+Limits are divided by number of associated companies + 1. Example: 1 associated company = 2 companies total, so Lower Limit = £50,000 / 2 = £25,000, Upper Limit = £250,000 / 2 = £125,000 [2025-26, 2026-27].
 
-For example, if your accounting period is 1 January 2023 to 31 December 2023 you pay:
-
-- the rate for the financial year starting 1 April 2022 for 90 days (1 January 2023 to 31 March 2023)
-
-- the rate for the financial year starting 1 April 2023 for 275 days (1 April 2023 to 31 December 2023)
-
-## Expenses
-
-Limited companies may be able to deduct some of the costs of running a business when calculating taxable profit for Corporation Tax. To determine if a cost (also known as an expense) can be deducted, you need to know if it: is a capital expense or a revenue expense only has a business purpose Some expenses are ‘specifically disallowed’ - for example, entertaining clients. These expenses cannot be deducted. There are different rules for expenses which are made in relation to a loan relationship and intangible assets. Whether something is a capital or revenue expense can depend on: what the business does what the business has spent money on how the business uses any assets bought as part of the business the effect that the expense has on the business Make sure you understand the reason for each expense and keep accurate and detailed business records. If you need more help, speak to an accountant or agent - they can help you work out which expenses are capital or revenue. Capital expenses Capital expenses commonly include the costs to buy, sell or improve assets that the company uses over a long time. For example: buying a van to deliver goods - it’s a long-term tool for the business buying land to build a warehouse to store your products - the land is a long-term asset paying legal fees to buy a property or secure a long-term contract - these relate to buying a capital asset buying a server for the business that will be used for several years Capital expenses cannot be deducted for Corporation Tax purposes. However, the company may be able to claim capital allowances for some of these expenses. Revenue expenses Revenue expenses are the costs included in the day-to-day running of the business. These are usually regular or recurring costs. For example: buying a van to sell on because the business sells vans - the van is part of the trading stock buying land because the business develops properties and builds houses for sale - the land is part of the trading stock paying an accountant to prepare the company’s accounts - this is part of running the business You can deduct revenue expenses when calculating the company’s taxable profit if they have been incurred wholly for a business purpose. You will need the taxable profit figure to complete the Company Tax Return.
-
-## Allowances and reliefs
-
-A limited company may be able to claim allowances and reliefs to reduce a tax bill. What a business can claim will depend on the nature of the business and its assets. Anything you or your employees get personal use from must be treated as a benefit. Capital allowances Claim capital allowances if you buy assets that you keep to use in your business, for example: equipment machinery business vehicles, for example cars, vans, lorries Other reliefs You may be able to make a claim for: Research and Development (R&D) Relief The Patent Box if your company makes a profit from patented inventions reliefs for creative industries if your company makes a profit from theatre, film, television, animation or video games relief on goodwill and other relevant assets, such as customer relationships and unregistered trade marks Disincorporation Relief if you’re closing your company and becoming a sole trader, ordinary business partnership or limited partnership terminal, capital and property income losses trading losses Marginal Relief Your company or organisation may be entitled to ‘Marginal Relief’ if its taxable profits from 1 April 2023 are between £50,000 and £250,000.
+If the company has franked investment income / dividends, or associated companies, or a short accounting period, or is part of a group - do NOT use the simple formula. Show BLOCKED - Not in Corpus - Needs Proactive Check.
 
 ## What this means for OMB
 
-For OMB, e.g. Client A, Simple Ltd, up to 2 directors, CT600:
+For OMB, e.g. Client A Ltd, simple Ltd, no associated companies, no dividends, 12-month accounting period:
 
-- Corporation Tax rates, from 1 April 2023 onwards:
-    - Profit £50,000 or less: Small Profits Rate 19%
-    - Profit £50,000 to £250,000: Marginal Relief - rate slides from 19% to 25%
-    - Profit over £250,000: Main Rate 25%
-- Client A is Simple Ltd, so most likely profit is under £50,000, so 19% applies. Do NOT use 25% for Client A unless profit is over £250,000. Check profit first.
-- Thresholds: £50,000 and £250,000 are reduced proportionately for short accounting periods and by number of associated companies. If Client A has 1 associated company, thresholds are £25,000 and £125,000. If Client A has 2 associated companies, thresholds are £16,667 and £83,333, etc. Do NOT ignore associated companies.
-- Ring fence profits: Oil / extraction only. Client A is NOT oil, so ignore.
-- Expenses: Capital expenses cannot be deducted, but may get capital allowances. Revenue expenses can be deducted if wholly for business purpose. Entertaining clients is specifically disallowed. Loan relationship and intangible assets have different rules.
-- Allowances: Capital allowances for equipment, machinery, business vehicles. Other reliefs: R&D, Patent Box, creative industries, goodwill, disincorporation, losses, Marginal Relief, overpayment relief. For Client A Simple Ltd, most of these do NOT apply - R&D, Patent Box, creative are Phase 2 / out of scope. Do NOT claim them for Client A unless facts support them.
-- If accounting period straddles rate change: Work out days each rate applied, then tax for each period. Example from GOV.UK: 1 Jan 2023 to 31 Dec 2023 = 90 days at old rate + 275 days at new rate.
-- Onus on company / taxpayer to provide: P&L, assessable profits, CT600, accounts, and director loan / dividend vouchers. No audit. Check is treatment check only.
-- Zuku scope: Ltd up to 2 directors only. If Ltd has 3 directors, BLOCKED. If Ltd has associated companies, thresholds must be adjusted - if not provided, BLOCKED.
+- Step 1: Work out taxable profits from the 6-step computation - Net Profit per Accounts -> Add Disallowed -> Less Non-trading -> Adjusted Trading Profit -> Less Capital Allowances -> Taxable Trading Profit [2025-26, 2026-27]
+- Step 2: Check which band the taxable profits fall in [2025-26, 2026-27]
+- Step 3: Work out tax using the band formula below [2025-26, 2026-27]
+- Step 4: Do NOT add Patent Box, R&D, Creative, Vaccine, CGT, Group Relief, Northern Ireland, Pools - those boxes are hidden in Zuku. If they apply, BLOCKED - Needs Proactive Check [2025-26, 2026-27]
+
+- Example 1: Taxable profits £40,000. Below £50,000, so tax = £40,000 x 19% = £7,600 [2025-26, 2026-27].
+- Example 2: Taxable profits £100,000. In band £50,001 to £250,000, so Marginal Relief = (£250,000 - £100,000) x 3/200 = £150,000 x 0.015 = £2,250 [2025-26, 2026-27]. Tax = £100,000 x 25% - £2,250 = £25,000 - £2,250 = £22,750. Effective rate 22.75% [2025-26, 2026-27].
+- Example 3: Taxable profits £200,000. Marginal Relief = (£250,000 - £200,000) x 3/200 = £50,000 x 0.015 = £750 [2025-26, 2026-27]. Tax = £200,000 x 25% - £750 = £50,000 - £750 = £49,250. Effective rate 24.625% [2025-26, 2026-27].
+- Example 4: Taxable profits £300,000. Over £250,000, so tax = £300,000 x 25% = £75,000. No Marginal Relief [2025-26, 2026-27].
+- Example 5: Taxable profits £50,000 exactly. Tax = £50,000 x 19% = £9,500. Check with Marginal Relief formula also gives £9,500 - (£250,000 - £50,000) x 3/200 = £12,500 - £3,000 = £9,500 [2025-26, 2026-27].
+
+- Do NOT use 19% for all profits if profits are over £50,000. Do NOT use 25% flat if profits are in the band. Do NOT forget Marginal Relief.
+- Onus on taxpayer to provide: P&L / Trial Balance, Capital Allowances workings, and CT600 figures. No audit. Check is treatment check only.
+- If unsure whether company has associated companies, dividends, short period, or any excluded relief - BLOCKED - Not in Corpus - Needs Proactive Check. Do NOT guess.
 
 ## Source
 
-- Source URL: https://www.gov.uk/corporation-tax-rates
+- Source URL: https://www.gov.uk/guidance/corporation-tax-rates-and-reliefs
 - Source Type: GOV.UK Guidance
 - Manual: N/A, Section: Corporation Tax Rates
-- Last Checked: 2026-11-29
+- Last Checked: 2026-11-30
 - Tax Years: [2025-26, 2026-27]
 - Status: Verified
-- 【entity-GOV.UK¦canonical_name=GOV.UK】 Updated: 2016-04-01

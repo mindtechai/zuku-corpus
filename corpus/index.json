@@ -2,8 +2,8 @@
   "corpus_name": "Zuku AI UK Tax - Corpus First",
   "version": "Phase 1 - OMB Only",
   "last_updated": "2026-11-30",
-  "scope": "OMB only - Sole Trader, Partnership up to 2, LLP up to 2, Ltd up to 2 directors/shareholders, Private Landlord up to 2 owners with 1 Buy-to-Let. Income: Employment, Unearned only (Dividends, Savings Interest, Rental), Trading, Rental from 1 BTL. Outside scope = BLOCKED.",
-  "rule": "Corpus-first, never invent citation, BIM number, rate, date, or version. If nothing retrieved, show BLOCKED - Not in Corpus - Needs Human Check.",
+  "scope": "OMB only - Sole Trader, Partnership, LLP, Ltd, Private Landlord. No hard limits on number of directors/partners/owners or properties. Income: Employment, Unearned only (Dividends, Savings Interest, Rental), Trading, Rental portfolio. Outside scope = BLOCKED.",
+  "rule": "Corpus-first, never invent citation, BIM number, rate, date, or version. If nothing retrieved, show BLOCKED - Not in Corpus - Needs Proactive Check.",
   "files": [
     {
       "path": "corpus/hmrc-manuals/bim/bim47805.md",
@@ -86,19 +86,27 @@
     {
       "path": "corpus/hmrc-manuals/income-tax-rates-personal-allowance.md",
       "title": "Income Tax Rates and Personal Allowance",
-      "source_type": "【entity-GOV.UK¦canonical_name=GOV.UK】 Guidance",
+      "source_type": " 【entity-GOV.UK¦canonical_name=GOV.UK】 Guidance",
       "status": "Verified"
     },
     {
       "path": "corpus/hmrc-manuals/personal-savings-allowance.md",
       "title": "Personal Savings Allowance",
-      "source_type": "【entity-GOV.UK¦canonical_name=GOV.UK】 Guidance",
-      "status": "Verified"
+      "source_type": " 【entity-GOV.UK¦canonical_name=GOV.UK】 Guidance",
+      "status": "Verified",
+      "tax_years": ["2025-26", "2026-27"]
+    },
+    {
+      "path": "corpus/section-24-finance-costs.md",
+      "title": "Section 24 - Finance Costs Restriction",
+      "source_type": " 【entity-GOV.UK¦canonical_name=GOV.UK】 Guidance",
+      "status": "Verified",
+      "tax_years": ["2025-26", "2026-27"]
     },
     {
       "path": "corpus/hmrc-manuals/dividend-allowance.md",
       "title": "Dividend Allowance",
-      "source_type": "【entity-GOV.UK¦canonical_name=GOV.UK】 Guidance",
+      "source_type": " 【entity-GOV.UK¦canonical_name=GOV.UK】 Guidance",
       "status": "Verified"
     },
     {
@@ -110,13 +118,13 @@
     {
       "path": "corpus/hmrc-manuals/corporation-tax-rates.md",
       "title": "Corporation Tax rates, expenses and reliefs - Rates",
-      "source_type": "【entity-GOV.UK¦canonical_name=GOV.UK】 Guidance",
+      "source_type": " 【entity-GOV.UK¦canonical_name=GOV.UK】 Guidance",
       "status": "Verified"
     },
     {
       "path": "corpus/hmrc-manuals/trading-allowance.md",
       "title": "Tax-free allowances on property and trading income - Trading Allowance",
-      "source_type": "【entity-GOV.UK¦canonical_name=GOV.UK】 Guidance",
+      "source_type": " 【entity-GOV.UK¦canonical_name=GOV.UK】 Guidance",
       "status": "Verified"
     },
     {
@@ -139,15 +147,16 @@
     }
   ],
   "test_cases": [
-    "Taxpayer A - Employment + Interest + 1 BTL",
+    "Taxpayer A - Employment + Interest + Rental portfolio",
     "Mrs A, 72, State Pensioner, Self-Employed Book-keeper, Car 79% business use",
-    "Client A - Simple Ltd, up to 2 directors"
+    "Client A - Simple Ltd, no hard limit on directors"
   ],
   "pricing": {
-    "SA_Check": "From £49 per taxpayer per tax year",
-    "CT600_Check": "From £99 per company per accounting period",
-    "VSME_Check": "From £29 per pack",
-    "Landlord_Check": "From £49 per taxpayer",
-    "Tax_Planning": "From £700 per taxpayer per plan"
+    "SA_Check": "From £129 per SA per taxpayer per tax year, incl. VAT",
+    "CT600_Check": "From £249 per Ltd per accounting period, incl. VAT",
+    "VSME_Basic": "£149 per pack, incl. VAT",
+    "VSME_Comprehensive": "£349 per pack, incl. VAT",
+    "Landlord_Check": "From £129 base + per property, incl. VAT",
+    "Tax_Planning": "From £700 per taxpayer per plan, incl. VAT"
   }
 }

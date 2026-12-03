@@ -1,7 +1,7 @@
 {
   "corpus_name": "Zuku AI UK Tax - Corpus First",
   "version": "Phase 1 - OMB Only",
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-03",
   "scope": "OMB only - Sole Trader, Partnership, LLP, Ltd, Private Landlord. No hard limits on number of directors/partners/owners or properties. Income: Employment, Unearned only (Dividends, Savings Interest, Rental), Trading, Rental portfolio. Outside scope = BLOCKED.",
   "rule": "Corpus-first, never invent citation, BIM number, rate, date, or version. If nothing retrieved, show BLOCKED - Not in Corpus - Needs Proactive Check.",
   "files": [
@@ -144,6 +144,13 @@
       "title": "Accounts and tax returns for private limited companies - CT600 Deadlines",
       "source_type": "GOV.UK Guidance",
       "status": "Verified"
+    },
+        {
+      "path": "corpus/rates.json",
+      "title": "Rates - Income Tax, Dividends, Section 24, Flat Rate Capital Asset Limit",
+      "source_type": "GOV.UK Guidance",
+      "status": "Verified",
+      "tax_years": ["2025-26", "2026-27"]
     }
   ],
   "test_cases": [
@@ -159,4 +166,4 @@
     "Landlord_Check": "From £129 base + per property, incl. VAT",
     "Tax_Planning": "From £700 per taxpayer per plan, incl. VAT"
   }
-}
+  }

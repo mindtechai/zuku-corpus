@@ -1,0 +1,39 @@
+{
+  "version": "2026-12-03",
+  "taxYears": {
+    "2025-26": {
+      "personalAllowance": 12570,
+      "personalAllowanceIncomeLimit": 100000,
+      "incomeTaxBasicRate": 0.2,
+      "incomeTaxHigherRate": 0.4,
+      "incomeTaxAdditionalRate": 0.45,
+      "incomeTaxBasicThreshold": 50270,
+      "incomeTaxHigherThreshold": 125140,
+      "dividendAllowance": 500,
+      "dividendBasicRate": 0.0875,
+      "dividendHigherRate": 0.3375,
+      "dividendAdditionalRate": 0.3935,
+      "section24ReliefRate": 0.2,
+      "flatRateCapitalAssetLimit": 2000,
+      "flatRateCapitalAssetLimitIncludesVAT": true,
+      "flatRateCapitalAssetTest": "atOrAbove"
+    },
+    "2026-27": {
+      "personalAllowance": 12570,
+      "personalAllowanceIncomeLimit": 100000,
+      "incomeTaxBasicRate": 0.2,
+      "incomeTaxHigherRate": 0.4,
+      "incomeTaxAdditionalRate": 0.45,
+      "incomeTaxBasicThreshold": 50270,
+      "incomeTaxHigherThreshold": 125140,
+      "dividendAllowance": 500,
+      "dividendBasicRate": 0.1075,
+      "dividendHigherRate": 0.3575,
+      "dividendAdditionalRate": 0.3935,
+      "section24ReliefRate": 0.2,
+      "flatRateCapitalAssetLimit": 2000,
+      "flatRateCapitalAssetLimitIncludesVAT": true,
+      "flatRateCapitalAssetTest": "atOrAbove"
+    }
+  }
+}

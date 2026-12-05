@@ -45,7 +45,9 @@
       "corporationTaxMainRate": 0.25,
       "corporationTaxLowerLimit": 50000,
       "corporationTaxUpperLimit": 250000,
-      "corporationTaxMarginalReliefFraction": 0.015
+      "corporationTaxMarginalReliefFraction": 0.015,
+      "hmrcOfficialRate": 0.0375,
+      "s455Rate": 0.3375
     },
     "2026-27": {
       "personalAllowance": 12570,
@@ -91,7 +93,9 @@
       "corporationTaxMainRate": 0.25,
       "corporationTaxLowerLimit": 50000,
       "corporationTaxUpperLimit": 250000,
-      "corporationTaxMarginalReliefFraction": 0.015
+      "corporationTaxMarginalReliefFraction": 0.015,
+      "hmrcOfficialRate": 0.0375,
+      "s455Rate": 0.3575
     }
   }
 }

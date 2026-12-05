@@ -40,7 +40,12 @@
       "wdaMainRate": 0.18,
       "wdaSpecialRate": 0.06,
       "vatStandardRate": 0.2,
-      "vatReducedRate": 0.05
+      "vatReducedRate": 0.05,
+      "corporationTaxSmallProfitsRate": 0.19,
+      "corporationTaxMainRate": 0.25,
+      "corporationTaxLowerLimit": 50000,
+      "corporationTaxUpperLimit": 250000,
+      "corporationTaxMarginalReliefFraction": 0.015
     },
     "2026-27": {
       "personalAllowance": 12570,
@@ -78,10 +83,15 @@
       "personalSavingsAllowanceHigher": 500,
       "personalSavingsAllowanceAdditional": 0,
       "aiaLimit": 1000000,
-      "wdaMainRate": 0.18,
+      "wdaMainRate": 0.14,
       "wdaSpecialRate": 0.06,
       "vatStandardRate": 0.2,
-      "vatReducedRate": 0.05
+      "vatReducedRate": 0.05,
+      "corporationTaxSmallProfitsRate": 0.19,
+      "corporationTaxMainRate": 0.25,
+      "corporationTaxLowerLimit": 50000,
+      "corporationTaxUpperLimit": 250000,
+      "corporationTaxMarginalReliefFraction": 0.015
     }
   }
 }
